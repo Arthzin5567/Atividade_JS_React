@@ -1,0 +1,71 @@
+.tasks-card {
+    width: min(520px, 100%);
+    padding: 24px;
+    border: 1px solid #454c5a;
+    border-radius: 8px;
+    background: #353b48;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+}
+
+.tasks-table {
+    width: 100%;
+    margin-top: 18px;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 6px;
+    background: #2b303a;
+}
+
+.tasks-table th,
+.tasks-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #454c5a;
+    text-align: left;
+    font-size: 15px;
+}
+
+.tasks-table th {
+    background: #272c35;
+    color: #f4f7fb;
+    font-weight: 600;
+}
+
+.tasks-table td {
+    color: #d8dee9;
+}
+
+.tasks-table tr:last-child td {
+    border-bottom: 0;
+}
+
+.task-done {
+    color: #8f98a8;
+    text-decoration: line-through;
+}
+
+.task-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.task-actions button {
+    padding: 8px 10px;
+    font-size: 14px;
+}
+
+.remove-button:hover:not(:disabled) {
+    border-color: #d35f5f;
+    background: #5a3438;
+}
+
+@media (max-width: 560px) {
+    .tasks-table th,
+    .tasks-table td {
+        padding: 10px 8px;
+        font-size: 14px;
+    }
+
+    .task-actions {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,26 @@
+.game-card {
+    width: min(520px, 100%);
+    padding: 24px;
+    border: 1px solid #454c5a;
+    border-radius: 8px;
+    background: #353b48;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+}
+
+.game-description {
+    color: #b8c2d0;
+}
+
+.attempts {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: #2b303a;
+    color: #dde6f2;
+}
+
+.hint {
+    min-height: 24px;
+    color: #8ab4f8;
+    font-weight: 600;
+}

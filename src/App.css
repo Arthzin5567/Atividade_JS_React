@@ -1,38 +1,103 @@
 .App {
   text-align: center;
+  min-height: 100vh;
+  background: #2f343f;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+body {
+  margin: 0;
+  background: #2f343f;
+  color: #d8dee9;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .App-header {
-  background-color: #282c34;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  gap: 24px;
   align-items: center;
+  justify-content: flex-start;
+  padding: 40px 16px;
+  color: #d8dee9;
+}
+
+h1 {
+  margin: 0 0 12px;
+  color: #f4f7fb;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+p {
+  margin: 8px 0;
+  color: #c4ccd8;
+  font-size: 16px;
+}
+
+form {
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 10px;
+  margin: 18px 0;
 }
 
-.App-link {
-  color: #61dafb;
+input {
+  width: min(260px, 100%);
+  padding: 11px 12px;
+  border: 1px solid #4b5363;
+  border-radius: 6px;
+  background: #252a33;
+  color: #eef3f8;
+  font-size: 15px;
+  outline: none;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+input:focus {
+  border-color: #5294e2;
+  box-shadow: 0 0 0 2px rgba(82, 148, 226, 0.25);
+}
+
+input:disabled {
+  color: #858c98;
+  background: #22262e;
+}
+
+button {
+  padding: 11px 16px;
+  border: 1px solid #4b5363;
+  border-radius: 6px;
+  background: #3b4252;
+  color: #eef3f8;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #454d5f;
+  border-color: #5294e2;
+}
+
+button:disabled {
+  color: #858c98;
+  cursor: not-allowed;
+}
+
+@media (max-width: 560px) {
+  .App-header {
+    padding: 24px 12px;
   }
-  to {
-    transform: rotate(360deg);
+
+  form {
+    flex-direction: column;
+  }
+
+  input,
+  button {
+    width: 100%;
   }
 }
